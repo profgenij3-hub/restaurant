@@ -524,7 +524,7 @@ body{font-family:Manrope,system-ui,sans-serif;color:#1C1917;background:#EFE9DD;-
   bars(); near();
 
   // Ссылки на PDF-меню (Google Drive). Чтобы заменить файл, поменяйте URL здесь и в href кнопок.
-  var PDF = { kitchen: './menu-kitchen.pdf', bar: './menu-bar.pdf' };
+var PDF = { menu: 'https://drive.google.com/file/d/1e4dYBfkmgQDkH04acXl2ih5OFy5wP9jF/view?usp=drivesdk' };
   $$('[data-pdf]').forEach(function (a) {
     var u = PDF[a.dataset.pdf];
     if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.removeAttribute('title'); }
